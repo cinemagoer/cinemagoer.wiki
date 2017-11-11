@@ -1,9 +1,7 @@
 h1. IMDbPY
 
-Welcome to the git clone of the official Mercurial repository.
-
 "IMDbPY":http://imdbpy.sf.net/ is a "Python":http://www.python.org/ package useful to retrieve and manage the data of the "IMDb":http://www.imdb.com/ movie database about movies, people, characters and companies.
 
-Platform-independent and written in pure Python (and few C lines), it can retrieve data from both the IMDb's web server and a local copy of the "whole database":http://www.imdb.com/interfaces/
+Platform-independent and written in pure Python 3, it can retrieve data from both the IMDb's web server and a local copy of the "whole database":http://www.imdb.com/interfaces/
 
 IMDbPY package can be very easily used by programmers and developers to provide access to the IMDb's data to their programs.
